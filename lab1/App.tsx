@@ -2,10 +2,6 @@ import { StatusBar } from 'expo-status-bar';
 import { Image, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 
-/**
- * Lab 1: I Am Rich
- * Displays a dark slate header bar and a centered diamond image on a blue-grey background.
- */
 export default function App() {
   return (
     <SafeAreaProvider>
